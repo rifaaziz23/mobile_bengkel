@@ -7,7 +7,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Antarmuka Bengkel</string>
+	<string>RSZ Garage 528</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>RSZ Garage 528 membutuhkan akses galeri untuk memilih foto layanan bengkel.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>RSZ Garage 528 membutuhkan akses kamera untuk mengambil foto layanan bengkel.</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
